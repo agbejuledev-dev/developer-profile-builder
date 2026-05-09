@@ -1,3 +1,9 @@
+<img width="936" height="479" alt="Screenshot 2026-05-09 131416" src="https://github.com/user-attachments/assets/d556db60-a056-4724-8e9f-b77414962590" />
+<img width="936" height="479" alt="Screenshot 2026-05-09 131416" src="https://github.com/user-attachments/assets/195ec1f1-ac2b-4cb3-9c64-f21e0d827ae5" />
+<img width="948" height="469" alt="Screenshot 2026-05-09 131401" src="https://github.com/user-attachments/assets/a507e8c5-d097-46be-9ac0-03d135186d5e" />
+<img width="951" height="505" alt="Screenshot 2026-05-09 131335" src="https://github.com/user-attachments/assets/7d060ee6-93a5-466a-ac7d-918320f47609" />
+<img width="944" height="492" alt="Screenshot 2026-05-09 131234" src="https://github.com/user-attachments/assets/09c20e9f-dc17-41d4-b0dd-0c7ba4c05832" />
+<img width="1920" height="1080" alt="Screenshot (25)" src="https://github.com/user-attachments/assets/3a563f62-c12e-427a-9d05-08edafc0c246" />
 # Developer Profile Builder
 
 A Stage 1 promotional assignment built with vanilla JavaScript (ES6+). The script processes a cohort of developers building profile cards, ranking by experience, tracking mentor workloads, and more  all without mutating the original data.
